@@ -4,4 +4,4 @@
 * https://www.terresdecafe.com/
 ***
 
-la presentation d'Eric http://www.lestorrefacteurs.fr/actu.php?id=21 --
+la présentation d'Eric http://www.lestorrefacteurs.fr/actu.php?id=21
